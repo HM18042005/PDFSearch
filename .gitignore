@@ -1,0 +1,17 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Local virtual environments
+.venv/
+venv/
+env/
+
+# PyInstaller build output
+build/
+dist/
+
+# Local code-signing artifacts
+PDFSearchCodeSigning.cer
+*.pfx
+*.p12
